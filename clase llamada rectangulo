@@ -1,0 +1,23 @@
+class Rectangulo:
+    def __init__(self, base, altura):
+        """
+        Constructor de la clase. 
+        Se ejecuta al crear un objeto de tipo Rectangulo.
+        """
+        self.base = base
+        self.altura = altura
+
+    def calcular_area(self):
+        """
+        Calcula y retorna el área del rectángulo.
+        Fórmula: base * altura
+        """
+        return self.base * self.altura
+
+# Ejemplo de uso:
+mi_rectangulo = Rectangulo(10, 5)
+area_total = mi_rectangulo.calcular_area()
+
+print(f"La base es: {mi_rectangulo.base}")
+print(f"La altura es: {mi_rectangulo.altura}")
+print(f"El área calculada es: {area_total}")

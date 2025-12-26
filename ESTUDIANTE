@@ -1,0 +1,19 @@
+class Estudiante:
+    def __init__(self, nombre, calificaciones):
+        """
+        Inicializa al estudiante con su nombre y una lista de notas.
+        """
+        self.nombre = nombre
+        self.calificaciones = calificaciones  # Se espera una lista de números
+
+    def calcular_promedio(self):
+        """
+        Calcula el promedio de la lista de calificaciones.
+        """
+        if not self.calificaciones:
+            return 0  # Evita error de división por cero si la lista está vacía
+        
+        suma_total = sum(self.calificaciones)
+        cantidad = len(self.calificaciones)
+        promedio = suma_total / cantidad
+        return promedio

@@ -1,0 +1,20 @@
+class Coche:
+    def __init__(self, marca, velocidad_inicial=0):
+        """
+        Inicializa el coche con una marca y una velocidad.
+        Si no se especifica velocidad, empieza en 0.
+        """
+        self.marca = marca
+        self.velocidad = velocidad_inicial
+
+    def aumentar_velocidad(self, incremento):
+        """
+        Suma el incremento a la velocidad actual.
+        """
+        self.velocidad += incremento
+        print(f"El coche {self.marca} ha acelerado. Velocidad actual: {self.velocidad} km/h")
+
+# Ejemplo de uso:
+mi_coche = Coche("FERRARIS", 50)
+mi_coche.aumentar_velocidad(20)  # Aumenta la velocidad en 20
+mi_coche.aumentar_velocidad(30)  # Aumenta la velocidad otros 30

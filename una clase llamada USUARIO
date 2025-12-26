@@ -1,0 +1,21 @@
+class Usuario:
+    def __init__(self, nombre, edad):
+        """
+        Constructor de la clase. Se ejecuta al crear un objeto.
+        """
+        self.nombre = nombre
+        self.edad = edad
+
+    def mostrar_datos(self):
+        """
+        Función (método) para imprimir la información del usuario.
+        """
+        print(f"Usuario: {self.nombre}")
+        print(f"Edad: {self.edad} años")
+
+# --- Ejemplo de uso ---
+# Creamos una instancia (objeto) de la clase Usuario
+nuevo_usuario = Usuario("Jose Gomez", 25)
+
+# Llamamos al método para mostrar los datos
+nuevo_usuario.mostrar_datos()

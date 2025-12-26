@@ -1,0 +1,30 @@
+class CuentaBancaria:
+    def __init__(self, titular, balance_inicial=0):
+        """
+        Inicializa la cuenta con un titular y un balance opcional.
+        """
+        self.titular = titular
+        self.balance = balance_inicial
+
+    def depositar(self, cantidad):
+        """
+        Suma la cantidad al balance actual si es positiva.
+        """
+        if cantidad > 0:
+            self.balance += cantidad
+            print(f"Depósito exitoso. Nuevo balance de {self.titular}: ${self.balance}")
+        else:
+            print("La cantidad a depositar debe ser mayor a cero.")
+
+    def retirar(self, cantidad):
+        """
+        Resta la cantidad al balance si hay fondos suficientes.
+        """
+        if cantidad > self.balance:
+            print(f"Fondos insuficientes. Balance actual: ${self.balance}")
+        elif cantidad <= 0:
+            print("La cantidad a retirar debe ser mayor a cero.")
+        else:
+            self.balance -= cantidad
+            print(f"Retiro exitoso. Nuevo balance de {self.titular}: ${self.balance}")
+
